@@ -1,0 +1,43 @@
+# Python Cache and Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python Virtual Environments
+venv/
+.venv/
+env/
+.env/
+
+# Node.js
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Vite/React Specific
+.vite/
+.eslintcache
+
+# Machine Learning (Models and Scalers)
+*.pth
+*.pkl
+*.h5
+*.joblib
+
+# Environment Files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# Build Artifacts
+build/
+out/
+bin/
+obj/
